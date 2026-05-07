@@ -1,1 +1,1 @@
-# Zx-Sprinter-Core-VHDL
+# Zx-Sprinter-Core-Verelog
